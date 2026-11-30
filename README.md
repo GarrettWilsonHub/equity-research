@@ -10,8 +10,8 @@
 
 | Ticker / Project | Strategy | Thesis / Focus | Materials |
 | :--- | :--- | :--- | :--- |
-| **ServiceNow ($NOW)** | Long Equity | Long at $102.25 ($141 PT, +38% upside); reverse DCF implies 12.5% growth vs. 11 consecutive cRPO beats and $1.7B AI net new ACV | [Pitch Deck (PDF)](./ServiceNow_Pitch_Deck.pdf) • [DCF Model (.xlsx)](./ServiceNow_DCF_Model.xlsx) |
-| **Adobe ($ADBE)** | Long Equity | 2026 Citadel Intercollegiate Stock Pitch Competition ($380 PT); co-authored with Marcello Delillo and Edwin Anthony | [Investment Memo (PDF)](<./Adobe Citadel Investment Memo.pdf>) • [DCF Model (.xlsx)](<./Adobe Citadel DCF Model.xlsx>) |
+| **ServiceNow ($NOW)** | Long Equity | Long at $102.25 ($141 PT, +38% upside); reverse DCF implies 12.5% growth vs. 11 consecutive cRPO beats and $1.7B AI net new ACV | [Pitch Deck (PDF)](./ServiceNow_Pitch_Deck.pdf) • [DCF Model (.xlsx)](https://github.com/GarrettWilsonHub/equity-research/raw/main/ServiceNow_DCF_Model.xlsx) |
+| **Adobe ($ADBE)** | Long Equity | 2026 Citadel Intercollegiate Stock Pitch Competition ($380 PT); co-authored with Marcello Delillo and Edwin Anthony | [Investment Memo (PDF)](<./Adobe Citadel Investment Memo.pdf>) • [DCF Model (.xlsx)](https://github.com/GarrettWilsonHub/equity-research/raw/main/Adobe%20Citadel%20DCF%20Model.xlsx) |
 | **S&P 500 Drawdowns** | Quantitative | Python study of historical SPY peak-to-trough drawdowns and recovery distributions (2006–2026) | [Jupyter Notebook (.ipynb)](./SP500_Historical_Drawdown_Analysis.ipynb) |
 
 ---
